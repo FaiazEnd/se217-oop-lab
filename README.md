@@ -31,9 +31,14 @@ se217-oop-lab/
 |   \-- BusCounter.java
 |-- week4/
 |   \-- week4_597.java
-\-- Week05/
-    |-- Student.java
-    \-- StudentDemo.java
+|-- Week05/
+|   |-- Student.java
+|   \-- StudentDemo.java
+\-- Week06/
+    |-- Employee.java
+    |-- Manager.java
+    |-- Developer.java
+    \-- EmployeeDemo.java
 ```
 
 ---
@@ -80,6 +85,15 @@ se217-oop-lab/
   - [`Student.java`](./Week05/Student.java): Encapsulated student model enforcing marks validation range `[0, 100]`.
   - [`StudentDemo.java`](./Week05/StudentDemo.java): Driver testing valid and invalid mark updates.
 
+### Week 06 - Inheritance & Dynamic Method Dispatch
+- **Directory:** [`Week06/`](./Week06/)
+- **Topics:** Inheritance (`extends`), method overriding (`@Override`), runtime polymorphism / dynamic method dispatch.
+- **Files:**
+  - [`Employee.java`](./Week06/Employee.java): Parent class with base `work()` method.
+  - [`Manager.java`](./Week06/Manager.java): Child class overriding `work()` (`"Manager is working"`).
+  - [`Developer.java`](./Week06/Developer.java): Child class overriding `work()` (`"Developer is writing code"`).
+  - [`EmployeeDemo.java`](./Week06/EmployeeDemo.java): Driver demonstrating dynamic dispatch via `Employee` references.
+
 ---
 
 ## How to Compile & Run
@@ -113,4 +127,10 @@ java -cp week4 week4_597
 ```bash
 javac Week05/Student.java Week05/StudentDemo.java
 java -cp Week05 StudentDemo
+```
+
+### Week 06 (Inheritance & Dynamic Dispatch)
+```bash
+javac Week06/Employee.java Week06/Manager.java Week06/Developer.java Week06/EmployeeDemo.java
+java -cp Week06 EmployeeDemo
 ```

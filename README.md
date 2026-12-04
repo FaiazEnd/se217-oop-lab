@@ -34,11 +34,31 @@ se217-oop-lab/
 |-- Week05/
 |   |-- Student.java
 |   \-- StudentDemo.java
-\-- Week06/
-    |-- Employee.java
-    |-- Manager.java
-    |-- Developer.java
-    \-- EmployeeDemo.java
+|-- Week06/
+|   |-- Employee.java
+|   |-- Manager.java
+|   |-- Developer.java
+|   \-- EmployeeDemo.java
+|-- Week07/
+|   |-- 252-35-597_UML.drawio
+|   \-- 252-35-597_UML.pdf
+|-- Week08/
+|   \-- Main.java
+|-- Week09/
+|   \-- CanteenBill.java
+|-- Week10/
+|   |-- LabRecord.java
+|   |-- MarkSheet.java
+|   |-- before.txt
+|   \-- after.txt
+|-- Week11/
+|   |-- Order.java
+|   |-- CanteenLog.java
+|   \-- CanteenApp.java
+\-- Week12/
+    |-- BookUnavailableException.java
+    |-- LibraryKiosk.java
+    \-- KioskApp.java
 ```
 
 ---
@@ -94,6 +114,36 @@ se217-oop-lab/
   - [`Developer.java`](./Week06/Developer.java): Child class overriding `work()` (`"Developer is writing code"`).
   - [`EmployeeDemo.java`](./Week06/EmployeeDemo.java): Driver demonstrating dynamic dispatch via `Employee` references.
 
+### Week 07 - UML Design: DIU Event Hub
+- **Directory:** [`Week07/`](./Week07/)
+- **Topics:** Class diagram (visibility, abstract, interface, static, association, aggregation, composition, dependency, generalization, realization) & Use Case diagram (`«include»`, `«extend»`, generalization).
+- **Files:** [`252-35-597_UML.drawio`](./Week07/252-35-597_UML.drawio), [`252-35-597_UML.pdf`](./Week07/252-35-597_UML.pdf).
+
+### Week 08 - Abstract Classes: Campus Library Fine Slip
+- **Directory:** [`Week08/`](./Week08/)
+- **Topics:** Abstract classes, abstract vs concrete methods, polymorphism via `LibraryItem[]`.
+- **Files:** [`Main.java`](./Week08/Main.java).
+
+### Week 09 - Interfaces: Canteen Discount Checkout
+- **Directory:** [`Week09/`](./Week09/)
+- **Topics:** Interfaces, multiple implementations (`StudentDiscount`, `FacultyDiscount`, `FestivalOffer`), interface parameter polymorphism.
+- **Files:** [`CanteenBill.java`](./Week09/CanteenBill.java).
+
+### Week 10 - Code Refactoring: Fix the Lab Mark Sheet
+- **Directory:** [`Week10/`](./Week10/)
+- **Topics:** Replacing parallel arrays with `LabRecord`, single-source total, early-return grading, constants, modular methods, regression verification.
+- **Files:** [`LabRecord.java`](./Week10/LabRecord.java), [`MarkSheet.java`](./Week10/MarkSheet.java), [`before.txt`](./Week10/before.txt), [`after.txt`](./Week10/after.txt).
+
+### Week 11 - File Handling: The Canteen Order Log
+- **Directory:** [`Week11/`](./Week11/)
+- **Topics:** `FileWriter`/`BufferedWriter`, `FileReader`/`BufferedReader`, CSV parsing, `FileNotFoundException` & `IOException` handling.
+- **Files:** [`Order.java`](./Week11/Order.java), [`CanteenLog.java`](./Week11/CanteenLog.java), [`CanteenApp.java`](./Week11/CanteenApp.java).
+
+### Week 12 - Exception Handling: The Library Kiosk That Never Crashes
+- **Directory:** [`Week12/`](./Week12/)
+- **Topics:** Custom checked exception (`BookUnavailableException`), `IllegalArgumentException`, `ArrayIndexOutOfBoundsException`, `NumberFormatException`, ordered `catch` blocks, `finally` block.
+- **Files:** [`BookUnavailableException.java`](./Week12/BookUnavailableException.java), [`LibraryKiosk.java`](./Week12/LibraryKiosk.java), [`KioskApp.java`](./Week12/KioskApp.java).
+
 ---
 
 ## How to Compile & Run
@@ -133,4 +183,34 @@ java -cp Week05 StudentDemo
 ```bash
 javac Week06/Employee.java Week06/Manager.java Week06/Developer.java Week06/EmployeeDemo.java
 java -cp Week06 EmployeeDemo
+```
+
+### Week 08 (Abstract Classes - Library Fine Slip)
+```bash
+javac Week08/Main.java
+java -cp Week08 Main
+```
+
+### Week 09 (Interfaces - Canteen Discount Checkout)
+```bash
+javac Week09/CanteenBill.java
+java -cp Week09 CanteenBill
+```
+
+### Week 10 (Code Refactoring - Lab Mark Sheet)
+```bash
+javac Week10/LabRecord.java Week10/MarkSheet.java
+java -cp Week10 MarkSheet
+```
+
+### Week 11 (File Handling - Canteen Order Log)
+```bash
+javac Week11/Order.java Week11/CanteenLog.java Week11/CanteenApp.java
+java -cp Week11 CanteenApp
+```
+
+### Week 12 (Exception Handling - Library Kiosk)
+```bash
+javac Week12/BookUnavailableException.java Week12/LibraryKiosk.java Week12/KioskApp.java
+java -cp Week12 KioskApp
 ```
